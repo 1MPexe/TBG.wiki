@@ -6,7 +6,7 @@ sequenceDiagram
     participant Enemy
     participant Core
     Terminal->>Player: Attack Command
-    Player->>Enemy: "THIS NEEDS A SIGNAL"
+    Player->>Enemy: action_done Signal
     Enemy->>Player: Random Response
     Enemy->>Core: next_turn Signal
 
