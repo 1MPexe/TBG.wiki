@@ -6,8 +6,9 @@ sequenceDiagram
     participant Enemy
     participant Core
     Terminal->>Player: Attack Command
-    Player->>Enemy: 'action_done' Signal
-    Enemy->>Player: Random Response
-    Enemy->>Core:'new_turn' Signal
+    Player->>Core: 'action_done' Signal
+    Core->>Enemy: Trigger Response
+    Enemy->>Player: Action to Player
+    Note right of Core:'new_turn' Signal
 
 ```
