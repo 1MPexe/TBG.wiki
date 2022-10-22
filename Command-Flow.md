@@ -8,6 +8,6 @@ sequenceDiagram
     Terminal->>Player: Attack Command
     Player->>Enemy: 'action_done' Signal
     Enemy->>Player: Random Response
-    Enemy->>Core:'next_turn' Signal
+    Enemy->>Core:'new_turn' Signal
 
 ```
