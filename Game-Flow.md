@@ -1,10 +1,13 @@
 ## Attack
 ```mermaid
 sequenceDiagram
+    participant Terminal
     participant Player
     participant Enemy
-    Player->>Enemy: Attack Command
-    
+    participant Core
+    Terminal->>Player: Attack Command
+    Player->>Enemy: "THIS NEEDS A SIGNAL"
     Enemy->>Player: Random Response
-    Note right of Player: Runs next_turn signal
+    Enemy->>Core: next_turn Signal
+
 ```
